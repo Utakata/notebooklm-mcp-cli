@@ -1,5 +1,7 @@
 # NotebookLM CLI & MCP Server
 
+[![日本語で読む](https://img.shields.io/badge/Language-日本語-blue)](README.ja.md)
+
 ![NotebookLM MCP Header](docs/media/header.jpg)
 
 [![PyPI version](https://img.shields.io/pypi/v/notebooklm-mcp-cli)](https://pypi.org/project/notebooklm-mcp-cli/)
